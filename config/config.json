@@ -1,0 +1,28 @@
+{
+  "scraper": {
+    "delay_min": 1,
+    "delay_max": 3,
+    "timeout": 10,
+    "max_retries": 3,
+    "user_agent_rotation": true
+  },
+  "region": {
+    "default_city": null,
+    "default_state": null,
+    "default_zip": null,
+    "geo_fence_radius_miles": 10
+  },
+  "output": {
+    "default_format": "json",
+    "save_path": "data/",
+    "include_timestamps": true
+  },
+  "filters": {
+    "min_email_length": 5,
+    "validate_emails": true,
+    "validate_phones": true,
+    "require_region_match": false
+  }
+}
+
+
